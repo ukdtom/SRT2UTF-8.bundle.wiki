@@ -13,5 +13,6 @@ So this agent will autocratically check if the external srt-file is encoded in u
 * [Installation](https://github.com/ukdtom/SRT2UTF-8.bundle/wiki/Installation)
 * [Configuration](https://github.com/ukdtom/SRT2UTF-8.bundle/wiki/Configuration)
 * Troubleshooting & Logging
+* Known issues
 
 
