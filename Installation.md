@@ -5,5 +5,8 @@ After downloading, extract the zip into the [plug-in directory](https://plexapp.
 For further instructions look [here](https://plexapp.zendesk.com/hc/en-us/articles/201187656-How-do-I-manually-install-a-channel-)
 
 
+[Back](https://github.com/ukdtom/SRT2UTF-8.bundle/wiki)
+
+
 
 
