@@ -8,7 +8,7 @@ Well....If you're like me, and rip your DVD to put it on Plex, and is running Sa
 However....My native language use extended characters (Danish), and most srt files found online are sadly encoded in ISO-8859-15 (Western).
 Outcome is, that native danish characters turn up as garbage on my tv.
 
-So this agent will autocratically check if the external srt-file is encoded in utf-8, and if not, then make a backup of it, and then convert it.   
+So this agent will automatically check if the external srt-file is encoded in utf-8, and if not, then make a backup of it, and then convert it.   
 
 * [Installation](https://github.com/ukdtom/SRT2UTF-8.bundle/wiki/Installation)
 * [Configuration](https://github.com/ukdtom/SRT2UTF-8.bundle/wiki/Configuration)
