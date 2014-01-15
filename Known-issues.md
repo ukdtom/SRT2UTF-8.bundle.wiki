@@ -4,4 +4,6 @@ As an outcome of this, a backup will be create, and then a new subtitle file ide
 
 It's merely a cosmetic issue, but will though create an extra subtitle file
 
+If you wants to check outstanding bugs, look [here](https://github.com/ukdtom/SRT2UTF-8.bundle/issues?page=1&state=open)
+
 [Back](https://github.com/ukdtom/SRT2UTF-8.bundle/wiki)
