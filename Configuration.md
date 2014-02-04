@@ -6,7 +6,8 @@ To do that, browse to your Plex Media Server, and click on the Tools icon at the
 * Then make sure, that the SRT2UTF-8 agent is selected, and is at the buttom as the last agent in the list, for all primary agents for both Movies and TV-Shows
 
 
-## Options, you can click on the little gear on the SRT2UTF-8 line
+## Options:
+You can click on the little gear on the SRT2UTF-8 line to acces them
 
 ### Create Backup
 When checked, a backup of the subtitle file will be created before changing it.
