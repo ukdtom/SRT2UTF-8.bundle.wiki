@@ -1,4 +1,5 @@
-So....
+So....The goal here is to test, if SRT2UTF-8 can handle subtitles downloaded from OpenSubtiles.com
+This beta is however limited to movie sections only
 
 # Challenge
 If you are up for a beta test, then I need you
@@ -13,3 +14,5 @@ You have the following skills:
 * You can tolerate, that the srt's from Open Subtitles might be rendered useless
 
 # Ack. above, so read ahead
+
+TODO
