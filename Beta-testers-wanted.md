@@ -33,4 +33,8 @@ If working okay, then [report back](https://github.com/ukdtom/SRT2UTF-8.bundle/i
 If not working okay, then [report back](https://github.com/ukdtom/SRT2UTF-8.bundle/issues/20) with log files
 
 
-TODO
+If you help me with this, then I help you with making your Plex solution better ;-)
+
+Best Regards
+
+Tommy
