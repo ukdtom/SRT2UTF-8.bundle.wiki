@@ -29,8 +29,8 @@ You have the following skills:
 * Select your test section, and do a "**FORCED** Refresh" of it
 * Test the result, after the refresh has finished. (Play the movies, and select some srt's from OS)
 
-If working okay, then report back
-If not working okay, then report back with log files
+If working okay, then [report back](https://github.com/ukdtom/SRT2UTF-8.bundle/issues/20)
+If not working okay, then [report back](https://github.com/ukdtom/SRT2UTF-8.bundle/issues/20) with log files
 
 
 TODO
