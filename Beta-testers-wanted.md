@@ -32,6 +32,10 @@ You have the following skills:
 If working okay, then [report back](https://github.com/ukdtom/SRT2UTF-8.bundle/issues/20)
 If not working okay, then [report back](https://github.com/ukdtom/SRT2UTF-8.bundle/issues/20) with log files
 
+# Note
+
+If you respond back to the forums, and not [here](https://github.com/ukdtom/SRT2UTF-8.bundle/issues/20) then you are automaticly disqualified from the beta
+
 
 If you help me with this, then I help you with making your Plex solution better ;-)
 
