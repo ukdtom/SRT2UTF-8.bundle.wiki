@@ -20,7 +20,17 @@ You have the following skills:
 * Create a **small** movie section, containing a couple of movies, where the OpenSubtitles doesn't work for you
 * Download the [the developer version of SRT2UTF-8](https://github.com/ukdtom/SRT2UTF-8.bundle/archive/tommy-work.zip), and install it
 * Make sure, that "Create Backup" and "Support OpenSubtitles" is enabled in the preferences of SRT2UTF-8
+* Make sure, that SRT2UTF-8 is enabled for "Freebase" or "The Movie Database", and is the lowest agent
 
+# The test
+
+* Delete the contents of the log directory
+* Restart your PMS
+* Select your test section, and do a "**FORCED** Refresh" of it
+* Test the result, after the refresh has finished. (Play the movies, and select some srt's from OS)
+
+If working okay, then report back
+If not working okay, then report back with log files
 
 
 TODO
