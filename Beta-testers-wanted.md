@@ -21,7 +21,8 @@ You have the following skills:
 * Download the [the developer version of SRT2UTF-8](https://github.com/ukdtom/SRT2UTF-8.bundle/archive/tommy-work.zip), and install it
 * Make sure, that "Create Backup" and "Support OpenSubtitles" is enabled in the preferences of SRT2UTF-8
 * Make sure, that SRT2UTF-8 is enabled for "Freebase" or "The Movie Database", and is the lowest agent
-  (Hint: Look [here](https://github.com/ukdtom/SRT2UTF-8.bundle/wiki/Configuration)
+
+  (Hint: Look [here](https://github.com/ukdtom/SRT2UTF-8.bundle/wiki/Configuration))
 
 # The test
 
