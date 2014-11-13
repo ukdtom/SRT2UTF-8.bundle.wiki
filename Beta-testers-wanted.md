@@ -15,4 +15,9 @@ You have the following skills:
 
 # Ack. above, so read ahead
 
+You need to do the following steps:
+* Create a **small** movie section, containing a couple of movies, where the OpenSubtitles doesn't work for you
+* Download the [the developer version of SRT2UTF-8](https://github.com/ukdtom/SRT2UTF-8.bundle/archive/tommy-work.zip), and install it
+
+
 TODO
