@@ -13,6 +13,8 @@ You can click on the little gear on the SRT2UTF-8 line to acces them
 When checked, a backup of the subtitle file will be created before changing it.
 It's **strongly** recommended not to disable this
 (Note...if detection goes bad, then your only option is to manually override your subtitle files with the back-up)
+### Support OpenSubtitles
+If this is enabled, then the agent will also check subtitles downloaded with the OpenSubtitles plugin, and correct them if needed
 ### Valid Subtitle extentions, seperated with a space
 Here you enter the valid extensions that this agent considers valid subtitle files
 ### Preferred language
