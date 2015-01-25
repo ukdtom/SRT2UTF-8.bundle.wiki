@@ -10,6 +10,7 @@ However....My native language use extended characters (Danish), and most srt fil
 Outcome is, that native danish characters turn up as garbage on my tv.
 
 So this agent will automatically check if the external srt-file is encoded in utf-8, and if not, then make a backup of it, and then convert it.
+To force detection of already downloaded srt's, do a "Forced Refresh" of the library section
 
 **WARNING**: Detecting encoding and language is not bulletproof.
 In fact, there's AFAIK still no way to make sure, that detection works 100% in any method used.
