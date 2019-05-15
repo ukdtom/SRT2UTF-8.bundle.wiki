@@ -2,7 +2,7 @@ To install this agent, download the zip file by pressing the "[Download Zip](htt
 
 After downloading, extract the zip into the [plug-in directory](https://plexapp.zendesk.com/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-), so it's located in a directory named srt2utf-8.bundle
 
-For further instructions look [here](https://plexapp.zendesk.com/hc/en-us/articles/201187656-How-do-I-manually-install-a-channel-)
+For further instructions look [here](https://support.plex.tv/articles/201187656-how-do-i-manually-install-a-plugin/)
 
 [Back](https://github.com/ukdtom/SRT2UTF-8.bundle/wiki)
 
