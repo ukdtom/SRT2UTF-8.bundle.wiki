@@ -9,6 +9,8 @@ To do that, browse to your Plex Media Server, and click on the Tools icon at the
 ## Options:
 You can click on the little gear on the SRT2UTF-8 line to acces them
 
+### Fix Subtitle Encoding
+When checked, the encoding of sidecar subtitles will no longer be converted to UTF-8. It is not recommended to disable this. However, a user may want to disable this if they only want a language code to be added to subtitle file names (if not present).
 ### Create Backup
 When checked, a backup of the subtitle file will be created before changing it.
 It's **strongly** recommended not to disable this
@@ -19,6 +21,8 @@ If this is enabled, then the agent will also check subtitles downloaded with the
 Here you enter the valid extensions that this agent considers valid subtitle files
 ### Preferred language
 If a subtitle file does not contains a language code, like "myMovie.**da**.srt", then the agent will assume that the subtitle file is in the selected language
+### Add language code to subtitle files if not present
+When checked, any sidecar subtitles that do not have a language code in the file name will be renamed. It is very important that you select your preferred language before enabling this setting.
 
 
 [Back](https://github.com/ukdtom/SRT2UTF-8.bundle/wiki)
