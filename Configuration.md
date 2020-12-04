@@ -23,7 +23,8 @@ Here you enter the valid extensions that this agent considers valid subtitle fil
 If a subtitle file does not contains a language code, like "myMovie.**da**.srt", then the agent will assume that the subtitle file is in the selected language
 ### Add language code to subtitle files if not present
 When checked, any sidecar subtitles that do not have a language code in the file name will be renamed. It is very important that you select your preferred language before enabling this setting.
-
+### Remove the original subtitle file after adding the language code
+Only takes effect if the "Add language code" option is also enabled. If disabled, the agent will copy the subtitle file instead of moving (renaming) it, leaving the original file in place.
 
 [Back](https://github.com/ukdtom/SRT2UTF-8.bundle/wiki)
  
